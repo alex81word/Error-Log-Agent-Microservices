@@ -1,0 +1,7 @@
+{
+  "log_text": "2026-06-07 14:32:11 ERROR WorkflowExecutionService\\nRequest timeout while calling payment-api.\\nExecution exceeded 30 seconds.\\nWorkflow ID: wf-8921",
+  "source_system": "n8n",
+  "environment": "production",
+  "processing_timestamp": null,
+  "correlation_id": "wf-8921"
+}

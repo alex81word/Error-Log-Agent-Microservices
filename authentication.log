@@ -1,0 +1,4 @@
+2026-06-07 15:10:42 CRITICAL UserAuthService
+Authentication failed: Invalid API token provided.
+Service account: billing-worker.
+Request rejected.

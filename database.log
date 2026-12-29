@@ -1,0 +1,4 @@
+2026-06-07 16:20:10 ERROR DatabaseConnectionService
+Connection refused while connecting to PostgreSQL.
+Database: customer_db.
+Maximum connection attempts exceeded.

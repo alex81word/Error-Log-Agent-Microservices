@@ -1,0 +1,10 @@
+{
+  "error_type": "timeout",
+  "severity": "warning",
+  "affected_component": "payment-api",
+  "suggested_action": "Reintentar con backoff limitado y verificar la disponibilidad del servicio externo.",
+  "error_message": "Request timeout while calling payment-api. Execution exceeded 30 seconds.",
+  "timestamp": "2026-06-07 14:32:11",
+  "confidence_score": 0.98,
+  "related_errors": []
+}
